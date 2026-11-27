@@ -787,12 +787,22 @@ La figura 4.2 muestra el banco de trabajo empleado para medir el consumo del mic
 
 Colocando un multímetro en modo amperímetro en JP6, se obtiene el siguiente consumo:
 
-$$P_{mcu_avg} = 3,3\ V \cdot I_{mcu_avg} = 3,3\ V \cdot 9\ mA = 29,7\ mW$$
+$$P_{mcu,avg} = 3,3\ V \cdot I_{mcu,avg} = 3,3\ V \cdot 9\ mA = 29,7\ mW$$
 
-El consumo es evidentemente mucho más bajo que el total de consumo. Entonces, ¿qué consume tanto?
+El consumo del microcontrolador es desproporcionadamente más bajo que el consumo total. Esto es normal, los periféricos del sistema, sobre todo el HC05 y el Buzzer, consumen mucha más corriente que el microcontrolador. Sin embargo, también se identifica un malfuncionamiento en la memoria EEPROM, evidenciado por un sobrecalentamiento inesperado.
 
-Se estima que la memoria EEPROM consume de forma constante casi 90 mA. Esto es extraño, debido a que no se encuentra en uso, simplemente alimentada.
+El PCB, sin el microcontrolador, consume 90 mA. Se estima que el consumo de la memoria EEPROM es de aproximadamente 60mA. Este comportamiento no es normal, ya que se espera una corriente de _standby_ de unos 5 uA, y una corriente de lectura de 1 mA.
 
+Debido a que no se pudo encontrar un error en el PCB, se intuye una avería en el módulo de memoria ocasionado por errores de alimentación durante la etapa experimental.
+
+Reevaluando para un funcionamiento correcto de la memoria EEPROM ($I_{avg,teórico} = I_{avg} - 60 \ mA$):
+
+En modo espera:
+$$P_{avg,teórico} = 5\ V \cdot 45\ mA = 225\ mW$$
+Al insertar una señal sonora en modo Recepción:
+$$P_{avg,teórico} = 5\ V \cdot 75\ mA = 375\ mW$$
+Al emitir una señal en modo Transmisión:
+$$P_{avg,teórico} = 5\ V \cdot 75\ mA = 375\ mW$$
 ### 4.2 Medición y análisis de tiempos de ejecución (WCET)
 
 Se utiliza un indicador de tiempo de ejecución (WCET: Worst Case Execution Time) para registrar el máximo tiempo de ejecución de cada tarea, y así garantizar que se encuentre dentro del límite de 1 ms.

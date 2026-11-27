@@ -783,7 +783,7 @@ La figura 4.2 muestra el banco de trabajo empleado para medir el consumo del mic
 <div align="center">
 <img width="800" src="https://github.com/SantangeloEzequiel/tdse-tf_3-06/blob/Presentaci%C3%B3n-Final/images/banco_de_trabajo.jpeg?raw=true"/>
 <p align="center"><em>Figura 4.2: Banco de trabajo utilizado para la medición del consumo del microcontrolador.</em></p>
-<div align="justify">
+</div>
 
 Colocando un multímetro en modo amperímetro en JP6, se obtiene el siguiente consumo:
 

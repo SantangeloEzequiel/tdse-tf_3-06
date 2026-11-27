@@ -793,7 +793,7 @@ El consumo del microcontrolador es desproporcionadamente más bajo que el consum
 
 El PCB, sin el microcontrolador, consume 90 mA. Se estima que el consumo de la memoria EEPROM es de aproximadamente 60mA. Este comportamiento no es normal, ya que se espera una corriente de _standby_ de unos 5 uA, y una corriente de lectura de 1 mA.
 
-Debido a que no se pudo encontrar un error en el PCB, se intuye una avería en el módulo de memoria ocasionado por errores de alimentación durante la etapa experimental.
+Debido a que no se pudo encontrar un error en el PCB, se intuye una avería en el módulo de memoria ocasionado por errores de manipulación durante las etapas iniciales del desarrollo, como la inversión accidental durante las etapas iniciales del desarrollo.
 
 Reevaluando para un funcionamiento correcto de la memoria EEPROM ($I_{avg,teórico} = I_{avg} - 60 \ mA$):
 

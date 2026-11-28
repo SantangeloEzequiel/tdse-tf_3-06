@@ -35,7 +35,7 @@ El presente documento detalla las características técnicas del producto, model
         - [2.3.3 LEDs (Diodos Emisores de Luz)](#233-leds-diodos-emisores-de-luz)
         - [2.3.4 Micrófono Electret](#234-micrófono-electret)
         - [2.3.5 Amplificador](#235-amplificador)
-        - [2.3.6 Buzzer 3,3 kHz](#236-buzzer-33khz)
+        - [2.3.6 Buzzer 3,3 kHz](#236-buzzer-3,3khz)
         - [2.3.7 Memoria E2PROM externa](#237-memoria-e2prom-externa)
         - [2.3.8 HC-05](#238-hc-05)
         - [2.3.9 Placa de desarrollo](#239-placa-de-desarrollo)

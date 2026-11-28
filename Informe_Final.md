@@ -798,10 +798,20 @@ Debido a que no se pudo encontrar un error en el PCB, se intuye una avería en e
 Reevaluando para un funcionamiento correcto de la memoria EEPROM ($I_{avg,teórico} = I_{avg} - 60 \ mA$):
 
 En modo espera:
+
+
 $$P_{avg,teórico} = 5\ V \cdot 45\ mA = 225\ mW$$
+
+
 Al insertar una señal sonora en modo Recepción:
+
+
 $$P_{avg,teórico} = 5\ V \cdot 75\ mA = 375\ mW$$
+
+
 Al emitir una señal en modo Transmisión:
+
+
 $$P_{avg,teórico} = 5\ V \cdot 75\ mA = 375\ mW$$
 ### 4.2 Medición y análisis de tiempos de ejecución (WCET)
 

@@ -1195,5 +1195,5 @@ Referencias:
 #
 <strong>Fin de memoria</strong>
 
-Última actualización: 9/11/2026
+Última actualización: 28/11/2026
 
